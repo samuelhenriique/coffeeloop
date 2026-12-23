@@ -1,5 +1,7 @@
 # CoffeeLoop
 
+[![Testes](https://github.com/samuelhenriique/coffeeloop/actions/workflows/testes.yml/badge.svg)](https://github.com/samuelhenriique/coffeeloop/actions/workflows/testes.yml)
+
 Rotação justa dos grupos do café de sexta-feira da equipe.
 
 **Versão 2.0.0**
@@ -84,6 +86,8 @@ Para usar os dados em outro computador ou navegador, clique em **Importar** e es
 ```powershell
 npm test
 ```
+
+Os testes também rodam sozinhos no GitHub a cada envio para a `main` e em cada pull request.
 
 ## Arquivos principais
 
